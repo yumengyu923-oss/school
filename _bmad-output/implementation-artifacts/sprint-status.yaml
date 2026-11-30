@@ -1,0 +1,82 @@
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created, ready for development
+#   - in-progress: Developer actively working on implementation
+#   - review: Implementation complete, ready for review
+#   - done: Story completed
+
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+
+# Action Item Status:
+#   - open: Committed during a retrospective, not yet addressed
+#   - in-progress: Actively being worked on
+#   - done: Completed
+
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when its first story starts (via build's sprint sync)
+# - Stories can be worked in parallel if team capacity allows
+# - Developer typically creates the next story after the previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+# - Retrospective appends its action items to action_items; the status view surfaces open ones
+generated: 11-24-2026 15:57
+last_updated: 11-30-2026 17:00
+project: 学校图书馆借阅管理系统
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output\implementation-artifacts
+development_status:
+  epic-1: done
+  1-1-使用演示账户登录和退出: done
+  1-2-按角色保护管理员功能: done
+  1-3-按题名-作者或-isbn-检索书目: done
+  1-4-查看书目和馆藏副本状态: done
+  1-5-管理员新增和编辑书目: done
+  1-6-管理员新增和停用馆藏副本: done
+  epic-1-retrospective: done
+
+  epic-2: done
+  2-1-原子借阅一个可借馆藏副本: done
+  2-2-执行借阅上限和重复借阅规则: done
+  2-3-归还自己的馆藏副本: done
+  2-4-查看个人借阅记录: done
+  2-5-管理员查看全部借阅记录: done
+  epic-2-retrospective: done
+
+  epic-3: done
+  3-1-无可借副本时加入预约队列: done
+  3-2-查看并取消自己的预约: done
+  3-3-归还后为队首生成预约保留: done
+  3-4-完成预约借阅并处理过期保留: done
+  epic-3-retrospective: done
+acceptance_mode: delegated-ai
+acceptance_evidence: docs/process/acceptance-records.md
+recording_status: excluded-by-user
+action_items:
+  - id: "epic-1-retro-item-1-核实真实成员身份-历史课堂和双sprint原始证据-不补造缺失事实"
+    epic: 1
+    action: "核实真实成员身份、历史课堂和双Sprint原始证据，不补造缺失事实"
+    owner: "于孟雨、胡颖"
+    status: open
+    ref: "_bmad-output/implementation-artifacts/epic-1-retro-2026-11-30.md"
+  - id: "epic-2-retro-item-2-核实真实成员身份-历史课堂和双sprint原始证据-不补造缺失事实"
+    epic: 2
+    action: "核实真实成员身份、历史课堂和双Sprint原始证据，不补造缺失事实"
+    owner: "于孟雨、胡颖"
+    status: open
+    ref: "_bmad-output/implementation-artifacts/epic-2-retro-2026-11-30.md"
+  - id: "epic-3-retro-item-3-核实真实成员身份-历史课堂和双sprint原始证据-不补造缺失事实"
+    epic: 3
+    action: "核实真实成员身份、历史课堂和双Sprint原始证据，不补造缺失事实"
+    owner: "于孟雨、胡颖"
+    status: open
+    ref: "_bmad-output/implementation-artifacts/epic-3-retro-2026-11-30.md"
